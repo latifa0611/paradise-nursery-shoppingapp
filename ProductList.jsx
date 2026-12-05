@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { addItem } from "./CartSlice";
 
@@ -47,6 +47,9 @@ export default function ProductList() {
   const cartItems = useSelector(state => state.cart.items);
   const [addedToCart,setAddedToCart] = useState({});
   const cartPlantIds = useMemo(()=>new Set(cartItems.map(item=>item.id)),[cartItems]);
+  useEffect(() => {
+    setAddedToCart(Object.fromEntries(cartItems.map(item => [item.name, true])));
+  }, [cartItems]);
   const handleAddToCart = plant => {
     dispatch(addItem(plant));
     setAddedToCart(previous=>({...previous,[plant.name]:true}));
