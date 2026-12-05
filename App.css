@@ -62,3 +62,28 @@ a { color: inherit; text-decoration: none; }
 .checkout-button { width: 100%; margin-top: 18px; }
 .continue-button { display: block; margin: 14px auto 0; }
 @media (max-width: 720px) { .cart-layout { grid-template-columns: 1fr; } .shop-header { padding: 18px 5%; } .brand { font-size: 1.25rem; } .cart-row { gap: 10px; } .cart-row img { width: 76px; height: 76px; } .cart-row-end { font-size: .9rem; } .tagline { display: none; } }
+
+
+/* Product categories and shared navigation */
+.shop-navbar { padding: 20px 7%; background: #fff; box-shadow: 0 2px 14px rgba(25,45,28,.06); }
+.navbar-links { display: flex; align-items: center; gap: 24px; list-style: none; padding: 0; margin: 0; }
+.nav-link { border: 0; background: transparent; color: #456342; font: inherit; font-weight: 700; padding: 9px 4px; }
+.nav-link.active { color: #263d2b; border-bottom: 2px solid #557b4e; }
+.cart-nav-link { display: inline-flex; align-items: center; gap: 7px; }
+.plant-category-section { margin: 48px 0; }
+.category-heading { margin: 0 0 22px; color: #2d4931; font-family: 'Playfair Display', serif; font-size: 1.8rem; }
+.product-image { display: block; width: 100%; height: 220px; object-fit: cover; }
+.product-name { margin: 8px 0; font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+.product-description { min-height: 48px; color: #778176; font-size: .9rem; line-height: 1.5; }
+.product-price { color: #345638; font-size: 1.1rem; }
+.primary-button:disabled { cursor: not-allowed; opacity: .62; transform: none; }
+.cart-item-image { flex-shrink: 0; }
+.cart-item-name { margin: 0 0 6px; }
+.cart-item-unit-price { margin: 0 0 10px; color: #7a8578; font-size: .85rem; }
+.cart-item-delete { border: 0; background: transparent; color: #a05b50; font-size: .8rem; }
+.landing-navbar { display: flex; align-items: center; justify-content: space-between; }
+@media (max-width: 620px) {
+  .shop-navbar { padding: 16px 5%; flex-wrap: wrap; gap: 12px; }
+  .navbar-links { gap: 12px; }
+  .nav-link { font-size: .88rem; }
+}
